@@ -1,0 +1,176 @@
+{
+    "run_date": "2026-08-03T20:31:09",
+    "target": 5000,
+    "collected": 1575,
+    "params": {
+        "months": 13,
+        "workers": 4,
+        "parts": 2,
+        "playwright": true
+    },
+    "by_country": {
+        "Turkey": 1575
+    },
+    "by_category": {
+        "turkey_tourism": 1326,
+        "turkey_economy": 249
+    },
+    "domains": [
+        {
+            "domain": "turizmguncel.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 352,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "turizmgazetesi.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 690,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "turizmajansi.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 1276,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "gmdergi.com",
+            "collected": 0,
+            "quota": 0,
+            "available": 0,
+            "note": "Google News indeksinde yok",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "tourexpi.com",
+            "collected": 86,
+            "quota": 87,
+            "available": 87,
+            "note": "kapasite düşük (~87)",
+            "methods": {},
+            "failures": {
+                "tekrar_eden_url": 87
+            }
+        },
+        {
+            "domain": "turizmgunlugu.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 255,
+            "note": "kapasite düşük (~242)",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "tourismtoday.net",
+            "collected": 124,
+            "quota": 124,
+            "available": 423,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "turizmaktuel.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 961,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "turizmnews.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 490,
+            "note": "",
+            "methods": {
+                "requests": 64
+            },
+            "failures": {
+                "tekrar_eden_url": 65
+            }
+        },
+        {
+            "domain": "turizmekonomi.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 423,
+            "note": "",
+            "methods": {
+                "requests": 124
+            },
+            "failures": {
+                "tekrar_eden_url": 3
+            }
+        },
+        {
+            "domain": "turizminsesi.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 133,
+            "note": "kapasite düşük (~124)",
+            "methods": {
+                "requests": 121,
+                "playwright": 3
+            },
+            "failures": {
+                "tekrar_eden_url": 4,
+                "tum_yontemler_basarisiz(http=200)": 1
+            }
+        },
+        {
+            "domain": "turizmdosyasi.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 192,
+            "note": "kapasite düşük (~187)",
+            "methods": {
+                "requests": 124
+            },
+            "failures": {
+                "tekrar_eden_url": 4,
+                "haber_disi_sayfa": 2
+            }
+        },
+        {
+            "domain": "bloomberght.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 1254,
+            "note": "",
+            "methods": {
+                "trafilatura": 124
+            },
+            "failures": {
+                "tekrar_eden_url": 2
+            }
+        },
+        {
+            "domain": "ekonomim.com",
+            "collected": 125,
+            "quota": 125,
+            "available": 1300,
+            "note": "",
+            "methods": {
+                "requests": 125
+            },
+            "failures": {
+                "haber_disi_sayfa": 2,
+                "tekrar_eden_url": 3
+            }
+        }
+    ]
+}

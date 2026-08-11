@@ -1,0 +1,227 @@
+{
+    "run_date": "2026-08-03T21:18:03",
+    "target": 5000,
+    "collected": 2196,
+    "params": {
+        "months": 13,
+        "workers": 4,
+        "parts": 2,
+        "playwright": true
+    },
+    "by_country": {
+        "Turkey": 2072,
+        "Germany": 124
+    },
+    "by_category": {
+        "turkey_tourism": 1326,
+        "turkey_economy": 746,
+        "germany_tourism": 124
+    },
+    "domains": [
+        {
+            "domain": "turizmguncel.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 350,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "turizmgazetesi.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 690,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "turizmajansi.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 1276,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "gmdergi.com",
+            "collected": 0,
+            "quota": 0,
+            "available": 0,
+            "note": "Google News indeksinde yok",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "tourexpi.com",
+            "collected": 86,
+            "quota": 87,
+            "available": 87,
+            "note": "kapasite düşük (~87)",
+            "methods": {},
+            "failures": {
+                "tekrar_eden_url": 87
+            }
+        },
+        {
+            "domain": "turizmgunlugu.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 254,
+            "note": "kapasite düşük (~242)",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "tourismtoday.net",
+            "collected": 124,
+            "quota": 124,
+            "available": 423,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "turizmaktuel.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 961,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "turizmnews.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 490,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "turizmekonomi.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 423,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "turizminsesi.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 132,
+            "note": "kapasite düşük (~124)",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "turizmdosyasi.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 192,
+            "note": "kapasite düşük (~187)",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "bloomberght.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 1254,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "ekonomim.com",
+            "collected": 125,
+            "quota": 125,
+            "available": 1300,
+            "note": "",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "news.foreks.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 516,
+            "note": "alt alan adı indekste yok; ana alan adı üzerinden sorgulanıyor",
+            "methods": {
+                "requests": 95,
+                "trafilatura": 29
+            },
+            "failures": {
+                "haber_disi_sayfa": 88,
+                "tekrar_eden_url": 1
+            }
+        },
+        {
+            "domain": "paraanaliz.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 349,
+            "note": "",
+            "methods": {
+                "requests": 124
+            },
+            "failures": {}
+        },
+        {
+            "domain": "tr.investing.com",
+            "collected": 0,
+            "quota": 125,
+            "available": 1300,
+            "note": "Cloudflare korumalı, Playwright gerekir",
+            "methods": {},
+            "failures": {
+                "tum_yontemler_basarisiz(http=403)": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "sabah.com.tr",
+            "collected": 124,
+            "quota": 124,
+            "available": 1291,
+            "note": "",
+            "methods": {
+                "trafilatura": 124
+            },
+            "failures": {
+                "haber_disi_sayfa": 194,
+                "tekrar_eden_url": 1
+            }
+        },
+        {
+            "domain": "milliyet.com.tr",
+            "collected": 125,
+            "quota": 125,
+            "available": 1300,
+            "note": "",
+            "methods": {
+                "trafilatura": 125
+            },
+            "failures": {
+                "haber_disi_sayfa": 14,
+                "tekrar_eden_url": 3
+            }
+        },
+        {
+            "domain": "fvw.de",
+            "collected": 124,
+            "quota": 124,
+            "available": 1222,
+            "note": "",
+            "methods": {
+                "trafilatura": 124
+            },
+            "failures": {}
+        }
+    ]
+}

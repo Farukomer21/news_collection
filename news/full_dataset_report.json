@@ -1,0 +1,543 @@
+{
+    "run_date": "2026-08-03T18:26:31",
+    "target": 5000,
+    "collected": 890,
+    "params": {
+        "months": 13,
+        "workers": 8,
+        "parts": 2,
+        "playwright": true
+    },
+    "by_country": {
+        "Turkey": 890
+    },
+    "by_category": {
+        "turkey_tourism": 890
+    },
+    "domains": [
+        {
+            "domain": "turizmguncel.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 352,
+            "note": "",
+            "methods": {
+                "requests": 123,
+                "trafilatura": 1
+            },
+            "failures": {
+                "tekrar_eden_url": 4,
+                "haber_disi_sayfa": 1
+            }
+        },
+        {
+            "domain": "turizmgazetesi.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 690,
+            "note": "",
+            "methods": {
+                "trafilatura": 124
+            },
+            "failures": {
+                "tekrar_eden_url": 1
+            }
+        },
+        {
+            "domain": "turizmajansi.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 1276,
+            "note": "",
+            "methods": {
+                "trafilatura": 124
+            },
+            "failures": {}
+        },
+        {
+            "domain": "gmdergi.com",
+            "collected": 0,
+            "quota": 0,
+            "available": 0,
+            "note": "Google News indeksinde yok",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "tourexpi.com",
+            "collected": 86,
+            "quota": 87,
+            "available": 87,
+            "note": "kapasite düşük (~87)",
+            "methods": {
+                "trafilatura": 86
+            },
+            "failures": {
+                "tekrar_eden_url": 1
+            }
+        },
+        {
+            "domain": "turizmgunlugu.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 256,
+            "note": "kapasite düşük (~242)",
+            "methods": {
+                "trafilatura": 122,
+                "requests": 2
+            },
+            "failures": {
+                "tekrar_eden_url": 6,
+                "haber_disi_sayfa": 2
+            }
+        },
+        {
+            "domain": "tourismtoday.net",
+            "collected": 124,
+            "quota": 124,
+            "available": 423,
+            "note": "",
+            "methods": {
+                "requests": 123,
+                "trafilatura": 1
+            },
+            "failures": {
+                "tekrar_eden_url": 2
+            }
+        },
+        {
+            "domain": "turizmaktuel.com",
+            "collected": 124,
+            "quota": 124,
+            "available": 962,
+            "note": "",
+            "methods": {
+                "requests": 123,
+                "trafilatura": 1
+            },
+            "failures": {
+                "tekrar_eden_url": 2
+            }
+        },
+        {
+            "domain": "turizmnews.com",
+            "collected": 60,
+            "quota": 124,
+            "available": 489,
+            "note": "",
+            "methods": {
+                "requests": 60
+            },
+            "failures": {
+                "tekrar_eden_url": 2,
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "turizmekonomi.com",
+            "collected": 0,
+            "quota": 124,
+            "available": 423,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 35,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "turizminsesi.com",
+            "collected": 0,
+            "quota": 124,
+            "available": 134,
+            "note": "kapasite düşük (~124)",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 31,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "turizmdosyasi.com",
+            "collected": 0,
+            "quota": 124,
+            "available": 191,
+            "note": "kapasite düşük (~187)",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 31,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "bloomberght.com",
+            "collected": 0,
+            "quota": 124,
+            "available": 1256,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "ekonomim.com",
+            "collected": 0,
+            "quota": 125,
+            "available": 1300,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "news.foreks.com",
+            "collected": 0,
+            "quota": 124,
+            "available": 516,
+            "note": "alt alan adı indekste yok; ana alan adı üzerinden sorgulanıyor",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 34,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "paraanaliz.com",
+            "collected": 0,
+            "quota": 124,
+            "available": 349,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 30,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "tr.investing.com",
+            "collected": 0,
+            "quota": 125,
+            "available": 1300,
+            "note": "Cloudflare korumalı, Playwright gerekir",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "sabah.com.tr",
+            "collected": 0,
+            "quota": 124,
+            "available": 1291,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "milliyet.com.tr",
+            "collected": 0,
+            "quota": 124,
+            "available": 1300,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "fvw.de",
+            "collected": 0,
+            "quota": 124,
+            "available": 1222,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "touristik-aktuell.de",
+            "collected": 0,
+            "quota": 124,
+            "available": 1204,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "reisevor9.de",
+            "collected": 0,
+            "quota": 124,
+            "available": 985,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "travelone.de",
+            "collected": 0,
+            "quota": 0,
+            "available": 0,
+            "note": "Google News indeksinde yok",
+            "methods": {},
+            "failures": {}
+        },
+        {
+            "domain": "trvlcounter.de",
+            "collected": 0,
+            "quota": 124,
+            "available": 170,
+            "note": "JS render, Playwright gerekir; kapasite düşük (~157)",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 31,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "travelbook.de",
+            "collected": 0,
+            "quota": 124,
+            "available": 1121,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "germany.travel",
+            "collected": 0,
+            "quota": 71,
+            "available": 71,
+            "note": "kapasite çok düşük (~54)",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 30,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "handelsblatt.com",
+            "collected": 0,
+            "quota": 124,
+            "available": 1300,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "wiwo.de",
+            "collected": 0,
+            "quota": 125,
+            "available": 1300,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "boersen-zeitung.de",
+            "collected": 0,
+            "quota": 124,
+            "available": 1239,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "finanzen.net",
+            "collected": 0,
+            "quota": 124,
+            "available": 1236,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "manager-magazin.de",
+            "collected": 0,
+            "quota": 124,
+            "available": 1208,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "atorus.ru",
+            "collected": 0,
+            "quota": 124,
+            "available": 1219,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "tourdom.ru",
+            "collected": 0,
+            "quota": 124,
+            "available": 1218,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "profi.travel",
+            "collected": 0,
+            "quota": 124,
+            "available": 503,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 31,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "ratanews.ru",
+            "collected": 0,
+            "quota": 124,
+            "available": 523,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "trn-news.ru",
+            "collected": 0,
+            "quota": 124,
+            "available": 201,
+            "note": "kapasite düşük (~202)",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 36,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "interfax-russia.ru",
+            "collected": 0,
+            "quota": 124,
+            "available": 1141,
+            "note": "JS render, Playwright gerekir",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "rbc.ru",
+            "collected": 0,
+            "quota": 125,
+            "available": 1300,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "kommersant.ru",
+            "collected": 0,
+            "quota": 125,
+            "available": 1300,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "vedomosti.ru",
+            "collected": 0,
+            "quota": 125,
+            "available": 1300,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "forbes.ru",
+            "collected": 0,
+            "quota": 124,
+            "available": 1260,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "finmarket.ru",
+            "collected": 0,
+            "quota": 124,
+            "available": 690,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 36,
+                "domain_terk_edildi": 1
+            }
+        },
+        {
+            "domain": "interfax.ru",
+            "collected": 0,
+            "quota": 124,
+            "available": 1300,
+            "note": "",
+            "methods": {},
+            "failures": {
+                "link_cozulemedi": 32,
+                "domain_terk_edildi": 1
+            }
+        }
+    ]
+}
